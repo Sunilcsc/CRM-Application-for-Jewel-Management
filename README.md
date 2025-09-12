@@ -1,2 +1,3 @@
-# hi
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/1bMkimTb47umgNP6xCi4A1?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+ JEWEL MANAGEMENT EXPLAINTION VIDEO 
+
+(https://drive.google.com/file/d/18iXIaZA_OAilJ_VVVVk-31pqZqgk0mXN/view?usp=sharing)
